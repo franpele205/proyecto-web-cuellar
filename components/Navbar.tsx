@@ -1,26 +1,19 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { site } from "@/lib/site";
 
+// Enlaces simples. «Pedir presupuesto» no va acá: vive una sola vez, como botón principal del inicio.
 const links = [
   { href: "#servicios", label: "Servicios" },
+  { href: "#empresa", label: "La empresa" },
   { href: "#camino", label: "El camino" },
-  { href: "#obras", label: "Obras" },
-  { href: "#nosotros", label: "Cómo trabajamos" },
+  { href: "#contacto", label: "Contacto" },
 ];
-
-function LogoMark() {
-  return (
-    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="4" fill="#1d2125" />
-      <path d="M16 4v6M16 13v6M16 22v6" stroke="#f5b400" strokeWidth="3" fill="none" />
-    </svg>
-  );
-}
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  // Sobre la foto del inicio la barra es transparente y clara; en el resto de la página, sólida.
+  const [sobreFoto, setSobreFoto] = useState(true);
   const menuButton = useRef<HTMLButtonElement>(null);
 
   // Cerrar el menú con Escape y devolver el foco al botón que lo abrió
@@ -36,51 +29,52 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
+  // La barra queda transparente mientras el inicio ocupa la franja superior de la pantalla.
+  useEffect(() => {
+    const hero = document.getElementById("inicio");
+    if (!hero) return;
+    const observer = new IntersectionObserver(([entry]) => setSobreFoto(entry.isIntersecting), {
+      rootMargin: "0px 0px -92% 0px",
+    });
+    observer.observe(hero);
+    return () => observer.disconnect();
+  }, []);
+
+  const modo = sobreFoto && !open ? "foto" : "solido";
+
   return (
-    <header className="nav">
-      <div className="wrap">
-        <a
-          href="#inicio"
-          className="flex items-center gap-2.5"
-          aria-label={`${site.nombre}, ir al inicio`}
-        >
-          <LogoMark />
-          <span className="text-xl font-medium tracking-tight">{site.marca}</span>
+    <header className="nav" data-modo={modo}>
+      <div className="nav-fila">
+        <a href="#inicio" className="nav-marca" aria-label="C&C Vial, ir al inicio">
+          {/* El logo se pinta con CSS (máscara) para poder cambiar de color al apuntarlo. */}
+          <span className="nav-logo" aria-hidden="true" />
         </a>
 
-        <nav aria-label="Principal" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Principal" className="nav-enlaces">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="link-draw whitespace-nowrap text-[15px] font-medium">
+            <a key={l.href} href={l.href} className="nav-enlace">
               {l.label}
             </a>
           ))}
-          <a href="#contacto" className="btn btn-primary">
-            Pedir presupuesto
-          </a>
         </nav>
 
-        <div className="flex items-center gap-2 lg:hidden">
-          <a href="#contacto" className="btn btn-primary nav-pedir">
-            Pedir presupuesto
-          </a>
-          <button
-            ref={menuButton}
-            type="button"
-            className="btn btn-secondary !w-11 !min-h-11 !p-0"
-            aria-expanded={open}
-            aria-controls="menu-movil"
-            aria-label={open ? "Cerrar menú" : "Abrir menú"}
-            onClick={() => setOpen((v) => !v)}
-          >
-            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-              {open ? (
-                <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" strokeWidth="1.8" />
-              ) : (
-                <path d="M4 8h16M4 16h16" stroke="currentColor" strokeWidth="1.8" />
-              )}
-            </svg>
-          </button>
-        </div>
+        <button
+          ref={menuButton}
+          type="button"
+          className="nav-menu"
+          aria-expanded={open}
+          aria-controls="menu-movil"
+          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          onClick={() => setOpen((v) => !v)}
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            {open ? (
+              <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" strokeWidth="1.8" />
+            ) : (
+              <path d="M4 8h16M4 16h16" stroke="currentColor" strokeWidth="1.8" />
+            )}
+          </svg>
+        </button>
       </div>
 
       {open && (
@@ -98,13 +92,6 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <a
-            href="#contacto"
-            onClick={() => setOpen(false)}
-            className="btn btn-primary mt-6 w-full"
-          >
-            Pedir presupuesto
-          </a>
         </nav>
       )}
 

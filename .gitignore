@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# exploraciones de diseño (locales, fuera del sitio)
+/exploraciones/

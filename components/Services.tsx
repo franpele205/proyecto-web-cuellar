@@ -2,43 +2,50 @@
 
 import type { CSSProperties } from "react";
 
-// Cada servicio se llena con el color de su material al apuntarlo.
+// Los servicios confirmados en EMPRESA.md, con los ejes principales primero.
+// Cada uno muestra una muestra de su material, que se abre al apuntarlo.
 const servicios = [
   {
-    titulo: "Pavimento asfáltico",
-    texto: "Carpetas nuevas y repavimentación de calles, accesos y rutas.",
-    fill: "#2a2f35",
-    fg: "#f3f2ee",
-  },
-  {
-    titulo: "Pavimento de hormigón",
-    texto: "Calzadas rígidas para tránsito pesado, playas y accesos industriales.",
-    fill: "#bdbab2",
-    fg: "#1d2125",
-  },
-  {
-    titulo: "Movimiento de suelos",
+    titulo: "Movimiento de suelo",
     texto: "Desmonte, relleno, nivelación y compactación para dejar la base lista.",
     fill: "#7b5b3d",
-    fg: "#ffffff",
+    textura: "url(/texturas/subrasante.svg)",
   },
   {
-    titulo: "Bacheo y mantenimiento",
-    texto: "Reparación de baches y sellado de fisuras antes de que el daño crezca.",
-    fill: "#4a5058",
-    fg: "#ffffff",
+    titulo: "Trabajos de hormigón y asfalto",
+    texto: "Calzadas, accesos y superficies en hormigón o en asfalto.",
+    fill: "#3b4148",
+    textura: "url(/texturas/carpeta.svg)",
   },
   {
-    titulo: "Drenaje y cordón cuneta",
-    texto: "Cunetas, alcantarillas y desagües para que el agua no destruya el camino.",
+    titulo: "Pavimentación y repavimentación",
+    texto: "Pavimento nuevo y renovación de calzadas gastadas.",
+    fill: "#2a2f35",
+    textura: "url(/texturas/carpeta.svg)",
+  },
+  {
+    titulo: "Construcción y mantenimiento de calles y rutas",
+    texto: "Calles y rutas nuevas, y el mantenimiento para que sigan en servicio.",
     fill: "#6a7077",
-    fg: "#ffffff",
+    textura: "url(/texturas/base.svg)",
   },
   {
-    titulo: "Señalización vial",
-    texto: "Demarcación y cartelería para que la obra termine lista para circular.",
-    fill: "#f5b400",
-    fg: "#1d2125",
+    titulo: "Bacheo y mantenimiento vial",
+    texto: "Reparación de baches y del pavimento dañado antes de que el problema crezca.",
+    fill: "#4a5058",
+    textura: "url(/texturas/carpeta.svg)",
+  },
+  {
+    titulo: "Demoliciones",
+    texto: "Demolición de pavimentos y estructuras para empezar de nuevo.",
+    fill: "#736a5e",
+    textura: "url(/texturas/subbase.svg)",
+  },
+  {
+    titulo: "Alquiler de maquinaria",
+    texto: "Equipos para tu obra. Contanos qué necesitás y por cuánto tiempo.",
+    fill: "#1d2125",
+    textura: "none",
   },
 ];
 
@@ -47,39 +54,30 @@ export default function Services() {
     <section id="servicios">
       <div className="wrap">
         <div className="grilla items-end">
-          <h2 className="titulo col-span-12 lg:col-span-7">Seis servicios de obra vial</h2>
+          <h2 className="titulo col-span-12 lg:col-span-7">Servicios de obra vial</h2>
           <p className="bajada col-span-12 lg:col-span-5">
-            Trabajamos toda la obra, desde el suelo hasta la pintura final. Elegí
-            un servicio y contanos qué necesitás.
+            Nuestro fuerte es el movimiento de suelo y las obras de hormigón y asfalto.
+            Elegí un servicio y contanos qué necesitás.
           </p>
         </div>
 
-        <ul className="mt-8 border-t border-[var(--line)] lg:mt-10">
+        <ul className="servicios-lista mt-6 border-t border-[var(--line)] lg:mt-8">
           {servicios.map((s) => (
             <li key={s.titulo}>
               <a
                 href="#contacto"
                 className="servicio"
-                style={{ "--fill": s.fill, "--fg": s.fg } as CSSProperties}
+                style={{ "--fill": s.fill, "--textura": s.textura } as CSSProperties}
                 // Deja elegido este servicio en el formulario de consulta
                 onClick={() =>
-                  window.dispatchEvent(new CustomEvent("cuellar:servicio", { detail: s.titulo }))
+                  window.dispatchEvent(new CustomEvent("ccvial:servicio", { detail: s.titulo }))
                 }
               >
-                <span className="servicio-nombre">{s.titulo}</span>
+                <span className="servicio-caja">
+                  <span className="servicio-bloque" aria-hidden="true" />
+                  <span className="servicio-nombre">{s.titulo}</span>
+                </span>
                 <span className="servicio-texto">{s.texto}</span>
-                <svg
-                  className="servicio-flecha"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                >
-                  <path d="M4 12h15M13 6l6 6-6 6" />
-                </svg>
               </a>
             </li>
           ))}

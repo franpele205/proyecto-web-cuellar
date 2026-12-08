@@ -44,7 +44,7 @@ const capas = [
     textura: "url(/texturas/subrasante.svg)",
     peso: 1.5,
     paraQue: "Es el cimiento de todo el camino: si falla, falla todo lo que está arriba.",
-    hacemos: "Estudiamos el suelo antes de proyectar y lo mejoramos si hace falta.",
+    hacemos: "Preparamos y compactamos el suelo antes de construir encima.",
   },
 ];
 

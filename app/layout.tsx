@@ -1,19 +1,31 @@
 import type { Metadata, Viewport } from "next";
-import { Rethink_Sans } from "next/font/google";
+import { Archivo, Manrope, Unbounded } from "next/font/google";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-// Una sola familia variable: los titulares se distinguen por tamaño, no por peso.
-const rethink = Rethink_Sans({
+// Titulares anchos (Unbounded) y cuerpo legible (Manrope).
+const unbounded = Unbounded({
   subsets: ["latin"],
-  variable: "--font-rethink",
+  variable: "--font-unbounded",
+  display: "swap",
+});
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-manrope",
+  display: "swap",
+});
+// Inicio: Archivo variable con el eje de ancho (wdth), para el titular ancho como el «VIAL» del logo.
+const archivo = Archivo({
+  subsets: ["latin"],
+  axes: ["wdth"],
+  variable: "--font-archivo",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: `${site.nombre} | Caminos, calles y rutas`,
   description:
-    "Constructora vial: pavimento asfáltico y de hormigón, movimiento de suelos, bacheo, drenaje y señalización. Pedí tu presupuesto.",
+    "Construcción vial en la provincia de Buenos Aires: movimiento de suelo, hormigón y asfalto, pavimentación, bacheo, demoliciones y alquiler de maquinaria. Pedí tu presupuesto.",
   other: {
     "page-type": "service",
     "site-kind": "other",
@@ -34,9 +46,12 @@ export default function RootLayout({
       data-type="service"
       data-radius="sharp"
       data-motion
-      className={rethink.variable}
+      className={`${unbounded.variable} ${manrope.variable} ${archivo.variable}`}
     >
-      <body>{children}</body>
+      <body>{children}{/* impeccable-live-start */}
+<script src="http://localhost:8400/live.js?token=a1e181bc-543b-4d58-afaa-30b634781776"></script>
+{/* impeccable-live-end */}
+</body>
     </html>
   );
 }
