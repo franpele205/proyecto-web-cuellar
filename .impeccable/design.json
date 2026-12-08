@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T23:07:32.102Z",
+  "title": "Design System: C&C Vial",
+  "extensions": {
+    "colorMeta": {
+      "marking": {
+        "role": "primary",
+        "displayName": "Amarillo C&C",
+        "canonical": "oklch(89.1% 0.182 97.2)",
+        "tonalRamp": [
+          "#110b00",
+          "#2f2300",
+          "#513e00",
+          "#755b00",
+          "#9f7d00",
+          "#bea40f",
+          "#decb75",
+          "#fcf0b5"
+        ]
+      },
+      "marking-hover": {
+        "role": "primary",
+        "displayName": "Amarillo C&C encendido",
+        "canonical": "oklch(91.7% 0.168 99.5)",
+        "tonalRamp": [
+          "#100b00",
+          "#2d2400",
+          "#4d3f00",
+          "#715d00",
+          "#997f00",
+          "#b9a52f",
+          "#dacc7e",
+          "#f9f0ba"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Noche",
+        "canonical": "oklch(17.2% 0.005 248.1)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232425",
+          "#3e4041",
+          "#5c5e60",
+          "#7e8083",
+          "#a2a5a7",
+          "#c9cbcc",
+          "#edeef0"
+        ]
+      },
+      "asphalt-deep": {
+        "role": "neutral",
+        "displayName": "Asfalto profundo",
+        "canonical": "oklch(18.9% 0.008 248.2)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232426",
+          "#3e4042",
+          "#5b5e61",
+          "#7d8185",
+          "#a2a5a8",
+          "#c8cbcd",
+          "#edeff0"
+        ]
+      },
+      "asphalt": {
+        "role": "neutral",
+        "displayName": "Asfalto",
+        "canonical": "oklch(24.5% 0.010 248.2)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222426",
+          "#3d4043",
+          "#5a5e62",
+          "#7c8186",
+          "#a1a5a9",
+          "#c8cbce",
+          "#eceff1"
+        ]
+      },
+      "asphalt-soft": {
+        "role": "neutral",
+        "displayName": "Asfalto gastado",
+        "canonical": "oklch(30.3% 0.013 253.0)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222427",
+          "#3d4044",
+          "#5a5e63",
+          "#7b8188",
+          "#a0a5ab",
+          "#c7cbd0",
+          "#eceff2"
+        ]
+      },
+      "asphalt-hover": {
+        "role": "neutral",
+        "displayName": "Asfalto aclarado",
+        "canonical": "oklch(36.9% 0.014 252.3)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222427",
+          "#3c4044",
+          "#595e64",
+          "#7a8189",
+          "#a0a5ac",
+          "#c7cbd0",
+          "#eceff2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Gris de lectura",
+        "canonical": "oklch(41.7% 0.013 248.1)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#222427",
+          "#3d4044",
+          "#595e63",
+          "#7a8188",
+          "#a0a5ab",
+          "#c7cbcf",
+          "#eceff2"
+        ]
+      },
+      "concrete": {
+        "role": "neutral",
+        "displayName": "Hormigón",
+        "canonical": "oklch(92.2% 0.007 88.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252422",
+          "#41403d",
+          "#5f5d5a",
+          "#82807b",
+          "#a6a4a1",
+          "#cbcac7",
+          "#efeeec"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Hormigón claro",
+        "canonical": "oklch(96.1% 0.005 95.1)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242423",
+          "#40403e",
+          "#5e5e5b",
+          "#81807d",
+          "#a5a4a2",
+          "#cbcac8",
+          "#efeeed"
+        ]
+      },
+      "gravel": {
+        "role": "material",
+        "displayName": "Grava",
+        "canonical": "oklch(54.2% 0.013 252.2)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222427",
+          "#3d4044",
+          "#595e64",
+          "#7b8188",
+          "#a0a5ab",
+          "#c7cbd0",
+          "#eceff2"
+        ]
+      },
+      "subbase": {
+        "role": "material",
+        "displayName": "Subbase",
+        "canonical": "oklch(52.9% 0.022 75.1)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#27231f",
+          "#443f38",
+          "#635c53",
+          "#887f72",
+          "#aba399",
+          "#d0c9c1",
+          "#f2eee8"
+        ]
+      },
+      "earth": {
+        "role": "material",
+        "displayName": "Tierra",
+        "canonical": "oklch(49.7% 0.061 63.8)",
+        "tonalRamp": [
+          "#100a05",
+          "#2d2117",
+          "#4e3c2b",
+          "#715841",
+          "#9a795a",
+          "#bb9f85",
+          "#dcc6b3",
+          "#fbebdd"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "El titular del inicio, en líneas cortas. Uno por página."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título de cada sección (las secciones viejas migran de Unbounded a esta voz)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Bajada de sección, hasta 34rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Textos de apoyo y descripciones."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Enlaces de la barra."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Etiquetas de campos y datos."
+      }
+    },
+    "shadows": [
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 4px #fdda0d",
+        "purpose": "Anillo de foco sobre claro; es un estado, no una altura."
+      },
+      {
+        "name": "title-on-photo",
+        "value": "0 1px 28px rgb(0 0 0 / 0.35)",
+        "purpose": "Sombra de texto difusa bajo el titular sobre la foto."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-ui",
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Estados de interfaz: 140 ms al entrar, 200 ms al salir, 90 ms al presionar."
+      },
+      {
+        "name": "ease-suave",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrada del inicio y avance de la flecha del botón."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "telón 1400ms · foto 2400ms · líneas 1100ms (+120ms) · columna 1000ms",
+        "purpose": "Entrada del inicio, unos 2 s en total."
+      },
+      {
+        "name": "hero-breathe",
+        "value": "26s ease-in-out infinite alternate, scale 1 → 1.07",
+        "purpose": "Respiración lenta de la foto del inicio después de la entrada."
+      },
+      {
+        "name": "logo-color",
+        "value": "220ms in / 320ms out",
+        "purpose": "Logo de blanco a amarillo sobre la foto."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "phone-stack",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "1024px"
+      },
+      {
+        "name": "desktop",
+        "value": "1280px"
+      },
+      {
+        "name": "wide",
+        "value": "1440px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "La acción principal del sitio, sobre oscuro. Una por vista.",
+      "html": "<button class=\"ds-btn-primary\">Pedir presupuesto <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 8h11M9 3.5 13.5 8 9 12.5\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg></button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:.6rem;min-height:52px;padding:0 20px 0 22px;border:0;border-radius:4px;background:#fdda0d;color:#1d2125;font:700 16px/1.2 'Manrope', system-ui, sans-serif;cursor:pointer;transition:background-color 200ms cubic-bezier(.2,.8,.2,1),transform 90ms cubic-bezier(.2,.8,.2,1)}.ds-btn-primary svg{transition:transform 200ms cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:#ffe54a}.ds-btn-primary:hover svg{transform:translateX(3px)}.ds-btn-primary:active{transform:scale(.98)}.ds-btn-primary:focus-visible{outline:2px solid #f3f2ee;outline-offset:2px}"
+    },
+    {
+      "name": "Botón sobre claro",
+      "kind": "button",
+      "refersTo": "button-primary-on-light",
+      "description": "Acción principal sobre fondos de hormigón.",
+      "html": "<button class=\"ds-btn-light\">Enviar consulta</button>",
+      "css": ".ds-btn-light{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;border-radius:4px;background:#1d2125;color:#f3f2ee;font:500 16px/1.2 'Manrope', system-ui, sans-serif;cursor:pointer;transition:background-color 200ms cubic-bezier(.2,.8,.2,1)}.ds-btn-light:hover{background:#3a4047}.ds-btn-light:focus-visible{outline:2px solid #1d2125;outline-offset:2px;box-shadow:0 0 0 4px #fdda0d}"
+    },
+    {
+      "name": "Enlace secundario",
+      "kind": "custom",
+      "refersTo": "link-secondary",
+      "description": "Va al lado del botón principal; la línea amarilla se pinta al apuntar.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-link\" href=\"#\">Ver obras</a></div>",
+      "css": ".ds-dark{background:#0e1012;padding:24px}.ds-link{color:#f3f2ee;font:700 16px/1.2 'Manrope', system-ui, sans-serif;text-decoration:none;padding:6px 0;background-image:linear-gradient(#fdda0d,#fdda0d),linear-gradient(rgb(243 242 238/.45),rgb(243 242 238/.45));background-repeat:no-repeat;background-position:0 100%;background-size:0% 2px,100% 1px;transition:background-size 200ms cubic-bezier(.2,.8,.2,1)}.ds-link:hover{background-size:100% 2px,100% 1px}.ds-link:focus-visible{outline:2px solid #f3f2ee;outline-offset:2px}"
+    },
+    {
+      "name": "Barra sobre la foto",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Barra transparente sobre el inicio; el logo pasa a amarillo al apuntar.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-logo\" href=\"#\">C&amp;C <b>VIAL</b></a><div class=\"ds-nav-links\"><a href=\"#\">Servicios</a><a href=\"#\">El camino</a><a href=\"#\">Obras</a><a href=\"#\">Cómo trabajamos</a><a href=\"#\">Contacto</a></div></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 32px;background:#0e1012;border-bottom:1px solid rgb(243 242 238/.18);color:#f3f2ee;font-family:'Manrope', system-ui, sans-serif}.ds-nav-logo{color:#f3f2ee;text-decoration:none;font:600 13px/1 Arial,sans-serif;transition:color 320ms cubic-bezier(.2,.8,.2,1)}.ds-nav-logo b{display:block;font:800 20px/1 Arial,sans-serif;letter-spacing:.04em}.ds-nav-logo:hover{color:#fdda0d;transition-duration:220ms}.ds-nav-links{display:flex;gap:32px}.ds-nav-links a{position:relative;color:#f3f2ee;opacity:.86;text-decoration:none;font-size:15px;font-weight:600;padding:8px 0}.ds-nav-links a::after{content:\"\";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#fdda0d;transform:scaleX(0);transform-origin:left;transition:transform 200ms cubic-bezier(.2,.8,.2,1)}.ds-nav-links a:hover{opacity:1}.ds-nav-links a:hover::after{transform:scaleX(1)}"
+    },
+    {
+      "name": "Campo de formulario",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Sin caja: la línea amarilla se pinta al enfocar.",
+      "html": "<label class=\"ds-field\"><span>Tipo de obra</span><input placeholder=\"Pavimentación de calle\"></label>",
+      "css": ".ds-field{display:grid;gap:4px;max-width:360px;font-family:'Manrope', system-ui, sans-serif;color:#1d2125}.ds-field span{font-size:14px;font-weight:500}.ds-field input{height:48px;border:0;border-bottom:1px solid rgb(29 33 37/.4);background:transparent;font:400 20px/1.2 'Manrope', system-ui, sans-serif;color:#1d2125;outline:none;background-image:linear-gradient(#fdda0d,#fdda0d);background-repeat:no-repeat;background-position:0 100%;background-size:0% 3px;transition:background-size 320ms cubic-bezier(.2,.8,.2,1)}.ds-field input:focus{background-size:100% 3px}"
+    },
+    {
+      "name": "Titular sobre foto",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "Titular del inicio en Archivo ancha, sobre una sombra local.",
+      "html": "<div class=\"ds-hero\"><h1 class=\"ds-hero-t\">Caminos, calles<br>y rutas.</h1></div>",
+      "css": ".ds-hero{background:radial-gradient(60% 80% at 20% 100%,rgb(10 11 13/.8),transparent),#2a2f35;padding:48px 32px 32px}.ds-hero-t{margin:0;color:#f3f2ee;font-family:Archivo,Arial,sans-serif;font-weight:650;font-stretch:118%;font-size:56px;line-height:.96;letter-spacing:-.03em;text-shadow:0 1px 28px rgb(0 0 0/.35)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Oficio a la vista",
+    "overview": "C&C Vial se muestra con lo que hace. La obra real (la máquina, la cuadrilla, el asfalto recién tendido, las luces de trabajo) es la imagen principal, y el diseño se ocupa de que se vea bien y se lea fácil. No hay metáforas ni ilustraciones decorativas: las fotos de obra, el equipo y los años de trabajo hacen el argumento, para una empresa grande, una desarrolladora o un municipio que evalúa si C&C Vial puede con su obra.\n\nEl carácter es sobrio, directo y de oficio. Pocas piezas bien resueltas: un titular ancho y grande, una bajada corta, una sola acción amarilla. La oscuridad del asfalto es el fondo natural de la marca, y el amarillo del logo aparece como la luz de trabajo: marca la acción y la identidad, nunca rellena por rellenar. El movimiento es lento y seguro, como la maquinaria; nada rebota ni llama la atención por sí mismo.\n\n**Estado de migración:** el inicio y la barra ya siguen este sistema. El resto de las secciones (Servicios, El camino, Obras, Cómo trabajamos, Contacto, Cierre) todavía usa el estilo anterior: titulares en Unbounded, amarillo `#f5b400` e ilustraciones de plano en lugar de fotos. Cualquier trabajo sobre esas secciones las lleva a este sistema.",
+    "keyCharacteristics": [
+      "La foto real de obra es la protagonista; el texto se apoya en sus zonas oscuras.",
+      "Un solo color vivo, el amarillo del logo, usado como acción e identidad.",
+      "Titulares en Archivo ancha, en la voz del «VIAL» del logo; cuerpo en Manrope.",
+      "Plano por regla: la profundidad la dan la foto y las superficies, nunca una sombra.",
+      "Movimiento lento y seguro, siempre quieto con «reducir movimiento»."
+    ],
+    "rules": [
+      {
+        "name": "La regla de la luz de trabajo",
+        "body": "El amarillo va sobre oscuro o como relleno de un botón. Nunca es texto ni línea fina sobre fondo claro, donde no alcanza contraste. Sobre la barra sólida el logo queda oscuro y no se vuelve amarillo.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del filtro local",
+        "body": "La foto nunca lleva un velo oscuro parejo. La legibilidad se resuelve con sombras radiales debajo de cada bloque de texto y una franja suave bajo la barra; el resto de la foto queda con su luz original.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del ancho",
+        "body": "El énfasis del titular lo dan el ancho y el tamaño de Archivo, no un peso mayor ni el color. Nunca va en amarillo ni en mayúsculas.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla de la altura",
+        "body": "Los titulares grandes también se limitan por el alto de la pantalla (`svh`), para que el inicio entre completo en una ventana.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla de la escena libre",
+        "body": "El texto sobre una foto nunca tapa la máquina, las personas ni las luces. Antes de ubicar un bloque se mapea la foto y el texto va a las zonas de asfalto o cielo; si en una proporción de pantalla no entra, la composición se apila.",
+        "section": "layout"
+      },
+      {
+        "name": "La regla del suelo",
+        "body": "Nada flota. Sin tarjetas flotantes, marcos decorativos ni vidrio esmerilado. Si un elemento necesita separarse, cambia de superficie o lleva una línea.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do usar fotos reales de obra de C&C Vial como imagen principal y apoyar el texto en sus zonas oscuras.",
+      "Do resolver la legibilidad sobre fotos con sombras locales debajo de cada bloque.",
+      "Do usar el amarillo C&C (`#fdda0d`) para la acción principal y la identidad, una sola acción amarilla por vista.",
+      "Do escribir los titulares en Archivo ancha (650, ancho 112–118%) y el cuerpo en Manrope.",
+      "Do animar solo `transform` y `opacity`, con curvas suaves y lentas, partir siempre del estado final y dejar todo quieto con «reducir movimiento».",
+      "Do verificar cada composición sobre foto en escritorio (1920, 1440, 1366, 1280, 1024) y en teléfono, cuidando que el texto no tape la escena.",
+      "Do mostrar solo datos confirmados en PRODUCT.md o EMPRESA.md."
+    ],
+    "donts": [
+      "Don't oscurecer la foto completa con un velo parejo.",
+      "Don't reemplazar una obra real con una ilustración, un plano decorativo o una imagen de stock.",
+      "Don't sumar tarjetas flotantes, marcos decorativos, etiquetas técnicas ni curvas de nivel sobre las fotos.",
+      "Don't usar sombras de elevación: la profundidad es la foto y la superficie.",
+      "Don't usar el amarillo como texto sobre fondo claro.",
+      "Don't repetir «Pedir presupuesto» en la barra ni poner dos botones amarillos en la misma vista.",
+      "Don't redondear más de 4px.",
+      "Don't usar Unbounded ni el amarillo `#f5b400` en trabajo nuevo: son del estilo anterior."
+    ]
+  }
+}
